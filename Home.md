@@ -5,3 +5,9 @@ Das hier zu findende Programm ist meine Implementierung zu der im Rahmen des Sem
 * einem Zeitpunkt, zu dem das Ereignis eintritt;
 * dem Dokument, in dem das Ereignis vorgekommen ist; 
 * dem Satz, in dem das Ereignis eintritt.
+
+Wie man das Programm startet findet man [[hier|Start]]
+
+Die Beschreibung des Ansatzes findet man [[hier|Approach]]
+
+Und die Evaluierung der Ergebnisse - [[hier|Evaluation]]
