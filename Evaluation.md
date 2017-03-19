@@ -12,3 +12,5 @@ Zur Verfügung standen für jede Entität je eine GoldStandard-Datei mit handges
 
 \
 Das Program liefert Ergebnisse, die im Gesamt-Vergleich des F-Measure etwa 0,6% besser abschneiden als die Resultate des besten Ansatzes der anderen SemEval2015 Teilnehmern. Auffällig dabei ist die Tatsache, dass unser Ansatz bessere Ergebnisse zu den Dokumenten-Sammlungen 1 und 2, jedoch schlechtere solche für die dritte Sammlung produziert. Das hängt meiner Meinung nach mit der Implementierung des Datumserkennung-Moduls, die sich zwar an der GuideLine von SemEval2015 orientierte, jedoch verfeinert werden könnte. 
+
+Zurück zum [[Anfang|Home]]
